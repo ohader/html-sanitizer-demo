@@ -36,8 +36,17 @@ $sanitized = $sanitizer->sanitize($payload);
                 </form>
             </div>
             <hr>
-            <h2>Result</h2>
-            <div class="row">
+            <h2>Result (code)</h2>
+            <div class="row" id="result-code">
+                <div class="col-12">
+                    <code>
+                        <?php echo htmlspecialchars($sanitized, ENT_QUOTES|ENT_SUBSTITUTE); ?>
+                    </code>
+                </div>
+            </div>
+            <hr>
+            <h2>Result (rendered)</h2>
+            <div class="row" id="result-inline">
                 <div class="col-12"><?php echo $sanitized; ?></div>
             </div>
         </div>
